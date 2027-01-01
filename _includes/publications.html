@@ -47,7 +47,7 @@
               {%- when "bibtex" -%}{%- assign label = "BibTeX" -%}
               {%- else -%}{%- assign label = l[0] | capitalize -%}
             {%- endcase -%}
-            <span>[<a href="{{ href }}">{{ label }}</a>]</span>
+            <a href="{{ href }}">{{ label }}</a>
           {%- endif -%}
         {% endfor %}
       </div>

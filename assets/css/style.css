@@ -313,7 +313,7 @@ a:hover { text-decoration: underline; }
 .topic .pub__title { font-family: var(--sans); font-size: 1rem; font-weight: 600; line-height: 1.45; margin-bottom: 1px; }
 .topic .pub__authors, .topic .pub__venue { font-size: 0.93rem; }
 .topic .pub__venue { display: block; margin-top: 0; }
-.topic .pub__links { display: flex; flex-wrap: wrap; gap: 0 10px; margin-top: 2px; font-size: 0.9rem; color: var(--faint); }
+.topic .pub__links { display: flex; flex-wrap: wrap; gap: 0 14px; margin-top: 2px; font-size: 0.9rem; color: var(--faint); }
 .topic .pub__links a { border: 0; padding: 0; font-size: inherit; color: var(--accent); background: none; }
 .topic .pub__links a:hover { text-decoration: underline; background: none; }
 .pub:target { background: var(--accent-soft); }

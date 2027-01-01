@@ -4,13 +4,14 @@
   papers live in _data/publications.yml and join a topic via `topic:`.
   The filter buttons need JavaScript; without it every topic is shown.
 {%- endcomment -%}
-<div class="topic-filter" role="group" aria-label="Filter by topic" hidden>
-  <button type="button" class="topic-filter__btn is-active" data-topic="all" aria-pressed="true">All<span class="topic-filter__count">{{ site.data.publications.size }}</span></button>
+<p class="topic-filter" role="group" aria-label="Filter by topic" hidden>
+  <span class="topic-filter__label">Show:</span>
+  <button type="button" class="topic-filter__btn is-active" data-topic="all" aria-pressed="true">All</button>
   {%- for t in site.data.research %}
-  {%- assign n = site.data.publications | where: "topic", t.id | size %}
-  <button type="button" class="topic-filter__btn" data-topic="{{ t.id }}" aria-pressed="false">{{ t.title }}{% if n > 0 %}<span class="topic-filter__count">{{ n }}</span>{% endif %}</button>
+  <span class="topic-filter__sep" aria-hidden="true">·</span>
+  <button type="button" class="topic-filter__btn" data-topic="{{ t.id }}" aria-pressed="false">{{ t.title }}</button>
   {%- endfor %}
-</div>
+</p>
 
 {% for t in site.data.research %}
 {%- assign pubs = site.data.publications | where: "topic", t.id -%}
@@ -30,7 +31,6 @@
         {%- endfor -%}
       </div>
       <div class="pub__venue">
-        {% if p.tag and p.tag != "" %}<span class="tag">{{ p.tag }}</span>{% endif %}
         <em>{{ p.venue }}</em>
         {% if p.note and p.note != "" %}<span class="pub__note">· {{ p.note }}</span>{% endif %}
       </div>

@@ -22,7 +22,7 @@ cv: "/files/cv.pdf"                 # replace files/cv.pdf with your latest CV
 scholar: "https://scholar.google.com/citations?user=JCla9gLlX-MC&hl=en"
 github: ""
 linkedin: "atreya-vedantam-249890276"
-arxiv: ""                           # e.g. "https://arxiv.org/a/vedantam_a_1"
+arxiv: "https://arxiv.org/search/?searchtype=author&query=Vedantam%2C+Atreya"
 twitter: ""                         # handle without the @
 
 # --- Top navigation: one tab per page ---------------------------------

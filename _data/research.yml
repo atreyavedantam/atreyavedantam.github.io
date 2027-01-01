@@ -19,7 +19,6 @@
 
 - id: "privacy"
   title: "Privacy"
-  status: "Work in progress."
 
 - id: "delayed-generalization"
   title: "Delayed generalization"

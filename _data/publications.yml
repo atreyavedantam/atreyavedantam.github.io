@@ -33,12 +33,14 @@
     pdf: "https://arxiv.org/pdf/2603.02031"
 
 - title: "Memory-Sample Tradeoffs in High-Dimensional Statistics"
-  authors: ["Ankit Pensia", "D. Gupta", "Kabir A. Verchand", "Vatsal Sharan", "Atreya Vedantam"]
-  venue: "Under review at STOC 2027"
+  authors: ["Ankit Pensia", "Devansh Gupta", "Kabir Aladin Verchand", "Vatsal Sharan", "Atreya Vedantam"]
+  venue: "arXiv preprint arXiv:2612.42591, 2026. Under review at STOC 2027"
   tag: "Under review"
   note: "Authors in randomized order"
   topic: "memory-constrained"
-  links: {}
+  links:
+    arxiv: "https://arxiv.org/abs/2612.42591"
+    pdf: "https://arxiv.org/pdf/2612.42591"
 
 - title: "On the Dynamics of Delayed Generalization in Linear Models"
   authors: ["Atreya Vedantam*", "Nataraj Das*", "Chandrashekar Lakshminarayanan"]
@@ -52,8 +54,10 @@
 
 - title: "Optimizing Entanglement Distillation and Swap Decisions in Homogeneous Quantum Repeater Chains"
   authors: ["Atreya Vedantam", "Krishna Jagannathan"]
-  venue: "Under review at SIGMETRICS 2027"
+  venue: "arXiv preprint arXiv:2612.33542, 2026. Under review at SIGMETRICS 2027"
   tag: "Under review"
   note: "Bachelor's thesis"
   topic: "misc"
-  links: {}
+  links:
+    arxiv: "https://arxiv.org/abs/2612.33542"
+    pdf: "https://arxiv.org/pdf/2612.33542"

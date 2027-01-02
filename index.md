@@ -27,7 +27,7 @@ media: []
 Hi, welcome to my website! I am Atreya Vedantam, a final-year student in the five-year Dual Degree (B.Tech. + M.Tech.) program in [Electrical Engineering at IIT Madras](https://www.ee.iitm.ac.in/).
 
 <div class="callout" role="note" markdown="1">
-✨ I am applying to PhD programs for Fall 2027 and would love to [chat](mailto:ee22b004@smail.iitm.ac.in) about potential opportunities.
+I am applying to PhD programs for Fall 2027 and would love to [chat](mailto:ee22b004@smail.iitm.ac.in) about potential opportunities.
 </div>
 
 I am interested in the foundations of modern machine learning. Broadly I ask the question:

@@ -34,7 +34,7 @@
 
 - title: "Memory-Sample Tradeoffs in High-Dimensional Statistics"
   authors: ["Ankit Pensia", "Devansh Gupta", "Kabir Aladin Verchand", "Vatsal Sharan", "Atreya Vedantam"]
-  venue: "arXiv preprint arXiv:2612.42591, 2026. Under review at STOC 2027"
+  venue: "Preprint."
   tag: "Under review"
   note: "Authors in randomized order"
   topic: "memory-constrained"
@@ -44,7 +44,7 @@
 
 - title: "On the Dynamics of Delayed Generalization in Linear Models"
   authors: ["Atreya Vedantam*", "Nataraj Das*", "Chandrashekar Lakshminarayanan"]
-  venue: "arXiv preprint arXiv:2602.08302, 2026. Under review at AISTATS 2027"
+  venue: "Preprint."
   tag: "Preprint"
   note: "* Equal contribution"
   topic: "delayed-generalization"
@@ -54,7 +54,7 @@
 
 - title: "Optimizing Entanglement Distillation and Swap Decisions in Homogeneous Quantum Repeater Chains"
   authors: ["Atreya Vedantam", "Krishna Jagannathan"]
-  venue: "arXiv preprint arXiv:2612.33542, 2026. Under review at SIGMETRICS 2027"
+  venue: "Preprint."
   tag: "Under review"
   note: "Bachelor's thesis"
   topic: "misc"

@@ -123,8 +123,8 @@ kbd {
 .search-btn__kbd { font-size: 0.68rem; }
 .theme-toggle {
   display: inline-flex; align-items: center; justify-content: center; flex: none;
-  width: 30px; height: 30px; border: 0; background: transparent; color: var(--muted);
-  cursor: pointer; font-size: 15px; border-radius: 3px;
+  height: 30px; padding: 0 2px; border: 0; background: transparent; color: var(--muted);
+  cursor: pointer; font: inherit; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
 }
 .theme-toggle:hover { color: var(--accent); }
 .when-dark { display: none; }
@@ -143,24 +143,15 @@ kbd {
   .topnav__inner { gap: 10px; }
   .topnav__links { gap: 13px; }
   .topnav__links a { font-size: 0.7rem; letter-spacing: 0.08em; }
-  .search-btn { width: 30px; padding: 0; justify-content: center; }
-  .search-btn__label, .search-btn__kbd { display: none; }
+  .search-btn { padding: 0 8px; font-size: 0.75rem; }
+  .search-btn__kbd { display: none; }
 }
 
 /* ---------- home header ---------- */
 .hero {
-  position: relative; isolation: isolate;
   display: grid; grid-template-columns: 168px 1fr; gap: 36px; align-items: center;
   padding: 64px 0 40px;
 }
-/* Gradient-flow drawing behind the header (assets/js/flow.js). */
-.flow {
-  position: absolute; z-index: -1; pointer-events: none;
-  top: 0; bottom: 0; left: 50%; width: 100vw; transform: translateX(-50%);
-  -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent);
-          mask-image: linear-gradient(to bottom, #000 55%, transparent);
-}
-.flow canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 .hero__photo { position: relative; justify-self: start; }
 .hero__photo img, .monogram {
   position: relative; display: block; width: 168px; height: 200px; object-fit: cover;
@@ -178,13 +169,6 @@ kbd {
   font-family: var(--serif); font-weight: 600; font-size: 3.1rem; line-height: 1.02;
   letter-spacing: -0.005em; margin: 0 0 14px;
 }
-.hero__tagline {
-  list-style: none; padding: 0; margin: 0 0 12px;
-  display: flex; flex-wrap: wrap; gap: 2px 0;
-  font-family: var(--caps); font-size: 1.08rem; font-weight: 600; color: var(--accent); line-height: 1.5;
-}
-.hero__tagline li { white-space: nowrap; }
-.hero__tagline li:not(:last-child)::after { content: "/"; margin: 0 9px; color: var(--faint); font-weight: 400; }
 .hero__affil { margin: 0 0 16px; font-family: var(--serif); font-style: italic; font-size: 1.18rem; }
 .hero__affil a { color: var(--text); }
 .links {
@@ -197,7 +181,6 @@ kbd {
   padding: 2px 0; border-bottom: 1px solid transparent;
 }
 .links a:hover { color: var(--accent); border-bottom-color: var(--accent); text-decoration: none; }
-.links .icon { color: var(--accent); font-size: 0.95rem; }
 @media (max-width: 680px) {
   .hero { grid-template-columns: 1fr; gap: 26px; padding: 36px 0 28px; }
   .hero__photo img, .monogram { width: 120px; height: 144px; font-size: 2.4rem; }
@@ -382,7 +365,6 @@ kbd {
 }
 .search.is-open .search__panel { transform: none; }
 .search__bar { display: flex; align-items: center; gap: 12px; padding: 14px 18px; border-bottom: 1px solid var(--rule); color: var(--accent); }
-.search__bar .icon { font-size: 1.05rem; }
 .search__input {
   flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--text);
   font-family: var(--serif); font-size: 1.35rem; padding: 0;
@@ -400,7 +382,6 @@ kbd {
   padding: 8px 18px 8px 16px; color: var(--text); border-left: 2px solid transparent;
 }
 .search__item a:hover { text-decoration: none; }
-.search__icon { flex: none; padding-top: 3px; color: var(--faint); display: inline-flex; }
 .search__body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
 .search__title { font-size: 0.98rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .search__snippet {
@@ -409,7 +390,6 @@ kbd {
 }
 .search__enter { color: var(--accent); font-size: 0.85rem; padding-top: 2px; opacity: 0; }
 .search__item.is-active a { background: var(--accent-soft); border-left-color: var(--accent); }
-.search__item.is-active .search__icon { color: var(--accent); }
 .search__item.is-active .search__enter { opacity: 1; }
 .search mark { background: transparent; color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
 .search__empty { margin: 0; padding: 26px 18px; color: var(--muted); font-family: var(--serif); font-style: italic; font-size: 1.15rem; }

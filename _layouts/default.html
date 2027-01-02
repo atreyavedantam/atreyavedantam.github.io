@@ -16,7 +16,7 @@
   <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Cormorant+SC:wght@500;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   <script>
     /* Apply the saved light/dark choice before paint (avoids a flash). */
@@ -42,7 +42,7 @@
 
   <main class="wrap">
     {%- comment -%}
-      Each tab is its own page (index.md, news.md, publications.md, …).
+      Each tab is its own page (index.md, publications.md, …).
       The page's `section:` decides which list from _data/ is shown under
       its text, and its `media:` list becomes a photo/video gallery.
     {%- endcomment -%}
@@ -115,5 +115,6 @@
     })();
   </script>
   <script src="{{ '/assets/js/search.js' | relative_url }}" defer></script>
+  {% if page.section == "about" %}<script src="{{ '/assets/js/flow.js' | relative_url }}" defer></script>{% endif %}
 </body>
 </html>

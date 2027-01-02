@@ -3,7 +3,7 @@
 #
 #  what:    main text (Markdown allowed: **bold**, *italics*, [link](https://...))
 #  detail:  optional text under it (Markdown allowed)
-#  when:    optional year / dates shown on the right
+#  when:    optional years, shown on the left (start – end)
 #  sub:     optional list of sub-entries (same fields), shown indented
 #  media:   optional photos / videos shown under this entry, e.g.
 #             media:
@@ -13,35 +13,31 @@
 #               - src: "/media/clip.mp4"               # video file (keep under ~50 MB)
 #
 #  To add an entry, copy an `- what:` block. To add a new group, copy a
-#  whole `- heading:` block. For photos/videos about the tab in general
+#  whole `- heading:` block (heading: "" shows no title). For photos/videos about the tab in general
 #  (not one entry), use the `media:` list at the top of the tab's page file.
 # =====================================================================
 
-- heading: "Positions of responsibility"
+
+- heading: ""
   items:
+    - what: "Founder, [Srinivasa Ramanujan Mathematics Competition (SRMC)](https://srmc.co.in/)"
+      detail: "Started an olympiad-style mathematics competition for engineering undergraduates."
+      when: "2024 – 2025"
     - what: "Head, [Mathematics Club](https://mathiitm.com/), IIT Madras"
-      detail: "I had the privilege of co-leading the Mathematics Club alongside a wonderful team of coordinators. Together, we organized events and competitions such as the Integration Bee and *a*<sub>*i*</sub> to AI."
-      when: "2023 – 25"
-      media: []
-      sub:
-        - what: "Founder, [Srinivasa Ramanujan Mathematics Competition (SRMC)](https://srmc.co.in/)"
-          detail: "With the club, I started SRMC, an olympiad-style mathematics competition for engineering undergraduates. It was heartening to see students from more than a hundred universities take part in its first year."
-          when: ""
+      detail: "Worked with a wonderful team to run the summer school and the Integration Bee."
+      when: "2024 – 2025"
     - what: "Coordinator, [AI Club](https://aiclubcfi.com/), IIT Madras"
-      when: "2024 – 25"
-
-- heading: "Mentoring & outreach"
-  items:
+      detail: "Helped design and run the AI/ML challenge at the Shaastra Techathon."
+      when: "2024 – 2025"
     - what: "Saathi Mentor, IIT Madras"
-      when: "Aug 2023 – Apr 2024"
+      detail: "Mentored four students through their first year at IIT Madras."
+      when: "2023 – 2024"
     - what: "Teaching Assistant, [SATHEE](https://sathee.iitk.ac.in/)"
-      when: "Apr – Oct 2023"
+      detail: "Recorded JEE problem-solving and concept videos for a free national platform (e.g. [mock test solutions](https://www.youtube.com/watch?v=WoNbKom5x4U), [electromagnetic waves](https://www.youtube.com/watch?v=7AB1C9WB1ww))."
+      when: "2023"
     - what: "Mentor, [Avanti Fellows](https://avantifellows.org/)"
-      when: "Nov 2022 – Oct 2023"
-
-- heading: "Writing & media"
-  items:
-    - what: "Writing Club Contingent, IIT Madras"
-      when: "Feb 2023 – Feb 2024"
-    - what: "Assistant Content Creator, [IITM TV](https://www.youtube.com/user/IITMTV)"
-      when: "Mar – Jul 2023"
+      detail: "Mentored two students from under-resourced schools as they prepared for the JEE."
+      when: "2022 – 2023"
+    - what: "Author, *The Tragedy of Girion*"
+      detail: "A fantasy novel I wrote as a child, published in November 2018."
+      when: "2018"

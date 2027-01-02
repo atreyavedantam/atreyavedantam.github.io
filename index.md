@@ -26,6 +26,10 @@ media: []
 
 Hi, welcome to my website! I am Atreya Vedantam, a final-year student in the five-year Dual Degree (B.Tech. + M.Tech.) program in [Electrical Engineering at IIT Madras](https://www.ee.iitm.ac.in/).
 
+<div class="callout" role="note" markdown="1">
+✨ I am applying to PhD programs for Fall 2027 and would love to [chat](mailto:ee22b004@smail.iitm.ac.in) about potential opportunities.
+</div>
+
 I am interested in the foundations of modern machine learning. Broadly I ask the question:
 
 *How do the mechanisms and constraints of learning shape the representations, behavior, and generalization of modern models?*
@@ -39,5 +43,3 @@ In the past I have worked in different areas. I am grateful to have worked with 
 In what seems like a previous lifetime, I was interested in quantitative finance. I enjoyed spending a summer interning at [Dynamic Technology Lab](https://www.dytechlab.com/), a hedge fund based in Singapore.
 
 In my free time, I play tennis and sing Carnatic (Indian classical) music. I also enjoy reading fiction, and I [write](https://www.goodreads.com/author/show/18595417.Atreya_Vedantam) too.
-
-**I am applying to PhD programs for Fall 2027.**

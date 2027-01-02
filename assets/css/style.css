@@ -188,6 +188,17 @@ a:hover { text-decoration: underline; }
 .prose li::marker { color: var(--faint); }
 .prose strong { font-weight: 600; }
 
+/* ---------- callout (highlighted note on the home page) ---------- */
+.callout {
+  margin: 4px 0 18px; padding: 12px 16px;
+  background: var(--accent-soft); color: var(--text);
+  border: 1px solid color-mix(in srgb, var(--accent) 28%, transparent);
+  border-left: 4px solid var(--accent); border-radius: 8px;
+  font-size: 0.98rem;
+}
+.callout p { margin: 0; }
+.callout a { font-weight: 600; }
+
 /* ---------- news ---------- */
 .news { list-style: none; margin: 0; padding: 0; }
 .news li { display: grid; grid-template-columns: 92px 1fr; gap: 14px; padding: 6px 0; }

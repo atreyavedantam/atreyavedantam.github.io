@@ -31,18 +31,6 @@
     return loading;
   }
 
-  function svg(d) { return '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + d + '</svg>'; }
-  var ICONS = {
-    Page: svg('<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/>'),
-    Topic: svg('<path d="M4 6h16M4 12h10M4 18h6"/>'),
-    Publication: svg('<path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/><path d="M9 8h6"/>'),
-    News: svg('<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>'),
-    Honors: svg('<circle cx="12" cy="9" r="5"/><path d="m8.5 13-1.5 8 5-3 5 3-1.5-8"/>'),
-    Teaching: svg('<path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/>'),
-    Experience: svg('<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/>'),
-    Blog: svg('<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>'),
-    Link: svg('<path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/>')
-  };
   var LABELS = { Page: 'Pages', Topic: 'Research topics', Publication: 'Publications', News: 'News', Honors: 'Honors', Teaching: 'Teaching', Experience: 'Experience', Blog: 'Blog posts', Link: 'Links' };
 
   function score(it, terms) {
@@ -109,7 +97,6 @@
         results.push(it);
         html += '<li role="option" id="sr-' + i + '" aria-selected="' + (i === 0) + '" class="search__item' + (i === 0 ? ' is-active' : '') + '">' +
           '<a href="' + escapeHtml(it.url) + '">' +
-          '<span class="search__icon" aria-hidden="true">' + (ICONS[it.kind] || ICONS.Page) + '</span>' +
           '<span class="search__body"><span class="search__title">' + mark(it.title || '', terms) + '</span>' +
           (terms.length && it.text ? '<span class="search__snippet">' + mark(snippet(it.text, terms), terms) + '</span>' : '') +
           '</span><span class="search__enter" aria-hidden="true">↵</span></a></li>';

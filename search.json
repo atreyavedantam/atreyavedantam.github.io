@@ -17,14 +17,13 @@ sitemap: false
   {%- endif -%}
 {%- endfor -%}
 {%- for t in site.data.research -%}
+  {%- assign tn = site.data.publications | where: "topic", t.id | size -%}
+  {%- if tn == 0 -%}{%- continue -%}{%- endif -%}
   ,{"kind":"Topic","title":{{ t.title | jsonify }},"url":{{ "/publications/#topic-" | append: t.id | relative_url | jsonify }},"text":{{ t.summary | markdownify | strip_html | normalize_whitespace | jsonify }}}
 {%- endfor -%}
 {%- for p in site.data.publications -%}
   {%- assign slug = p.title | slugify -%}
   ,{"kind":"Publication","title":{{ p.title | jsonify }},"url":{{ "/publications/#pub-" | append: slug | relative_url | jsonify }},"text":{{ p.authors | join: ", " | remove: "*" | append: " · " | append: p.venue | jsonify }}}
-{%- endfor -%}
-{%- for n in site.data.news -%}
-  ,{"kind":"News","title":{{ n.text | markdownify | strip_html | normalize_whitespace | truncate: 110 | jsonify }},"url":{{ "/news/" | relative_url | jsonify }},"text":{{ n.date | append: " · " | append: n.text | markdownify | strip_html | normalize_whitespace | jsonify }}}
 {%- endfor -%}
 {%- assign groupsets = "Honors|/|honors,Teaching|/teaching/|teaching,Experience|/experience/|experience" | split: "," -%}
 {%- for gs in groupsets -%}

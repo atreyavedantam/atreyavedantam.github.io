@@ -18,7 +18,7 @@ media: []
   =====================================================================
    ABOUT TAB (the home page) — this is the text under your name and photo.
    Plain Markdown: **bold**, *italics*, [link text](https://...).
-   Every other tab is its own page file (news.md, publications.md,
+   Every other tab is its own page file (publications.md,
    teaching.md, experience.md, blog.md), and the
    entries on each tab come from the matching file in _data/.
   =====================================================================

@@ -2,14 +2,13 @@
 
 This is my personal academic website, built with plain Jekyll. GitHub Pages rebuilds it on every push to `master`, and the live site is at <https://atreyavedantam.github.io>.
 
-Each tab in the top menu is its own page: **About, News, Publications, Teaching, Experience, Blog**.
+Each tab in the top menu is its own page: **About, Publications, Teaching, Experience, Blog**.
 
 ## Where to edit what
 
 | Tab / item | Page file (intro text + tab photos/videos) | Entries |
 |---|---|---|
 | **About** (home) | `index.md` | Honors: `_data/honors.yml` |
-| **News** | `news.md` | `_data/news.yml` |
 | **Publications** | `publications.md` | `_data/publications.yml` |
 | **Teaching** | `teaching.md` | `_data/teaching.yml` |
 | **Experience** | `experience.md` | `_data/experience.yml` |

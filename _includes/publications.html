@@ -2,19 +2,24 @@
   Publications, grouped by research topic.
   Topics (headings, descriptions, order) live in _data/research.yml;
   papers live in _data/publications.yml and join a topic via `topic:`.
+  A topic with no papers yet is hidden, with its filter link.
   The filter buttons need JavaScript; without it every topic is shown.
 {%- endcomment -%}
 <p class="topic-filter" role="group" aria-label="Filter by topic" hidden>
   <span class="topic-filter__label">Show:</span>
   <button type="button" class="topic-filter__btn is-active" data-topic="all" aria-pressed="true">All</button>
   {%- for t in site.data.research %}
+  {%- assign n = site.data.publications | where: "topic", t.id | size %}
+  {%- if n > 0 %}
   <span class="topic-filter__sep" aria-hidden="true">·</span>
   <button type="button" class="topic-filter__btn" data-topic="{{ t.id }}" aria-pressed="false">{{ t.title }}</button>
+  {%- endif %}
   {%- endfor %}
 </p>
 
 {% for t in site.data.research %}
 {%- assign pubs = site.data.publications | where: "topic", t.id -%}
+{%- if pubs.size > 0 -%}
 <section class="topic" id="topic-{{ t.id }}" data-topic="{{ t.id }}">
   <h2 class="topic__title">{{ t.title }}</h2>
   {% if t.summary and t.summary != "" %}<div class="topic__summary">{{ t.summary | markdownify }}</div>{% endif %}
@@ -60,6 +65,7 @@
   <p class="topic__status">{{ t.status }}</p>
   {% endif %}
 </section>
+{%- endif -%}
 {% endfor %}
 
 <script>

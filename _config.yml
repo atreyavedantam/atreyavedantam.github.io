@@ -26,17 +26,17 @@ arxiv: "https://arxiv.org/search/?searchtype=author&query=Vedantam%2C+Atreya"
 twitter: ""                         # handle without the @
 
 # --- Top navigation: one tab per page ---------------------------------
-# Each tab is its own page file in the repo root (index.md, news.md, …).
+# Each tab is its own page file in the repo root (index.md, publications.md, …).
 # Reorder the lines to reorder tabs; delete a line to hide a tab.
 nav:
   - { title: "About",            url: "/" }
-  - { title: "News",             url: "/news/" }
   - { title: "Publications",     url: "/publications/" }
   - { title: "Teaching",         url: "/teaching/" }
   - { title: "Experience",       url: "/experience/" }
   - { title: "Blog",             url: "/blog/" }
 
-# How many news items to show before the "Show older news" toggle.
+# News tab is turned off. To bring it back, restore news.md from git history,
+# add `- { title: "News", url: "/news/" }` above.
 news_visible: 6
 
 # --- Site metadata (browser tab, search engines, link previews) -------
